@@ -1,2 +1,2 @@
 # hello-world
-This repository is for practicing the GitHub flow. 
+I live in a pineapple under the sea. 
